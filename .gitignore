@@ -82,8 +82,12 @@ nbbuild/
 nbdist/
 
 ### ===========================================
-### Node.js / Frontend
+### Node.js / Frontend / Cloudflare Workers
 ### ===========================================
+node_modules/
+.wrangler/
+public/
+worker/generated/
 frontend/node/
 frontend/node_modules/
 frontend/package-lock.json
