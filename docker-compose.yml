@@ -27,6 +27,8 @@ services:
         condition: service_healthy
       vault:
         condition: service_started
+    networks:
+      - app-network
 
   db:
     image: postgres:latest
@@ -45,6 +47,8 @@ services:
       interval: 10s
       timeout: 5s
       retries: 5
+    networks:
+      - app-network
 
   redis:
     image: redis:latest
@@ -59,6 +63,8 @@ services:
       interval: 10s
       timeout: 5s
       retries: 5
+    networks:
+      - app-network
 
   vault:
     image: hashicorp/vault:latest
@@ -75,6 +81,12 @@ services:
     command: "server -dev"
     cap_add:
       - IPC_LOCK
+    networks:
+      - app-network
+
+networks:
+  app-network:
+    driver: bridge
 
 volumes:
   db_data:

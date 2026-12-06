@@ -23,4 +23,4 @@ USER appuser
 
 EXPOSE 8080
 
-ENTRYPOINT ["java", "-XX:MaxRAMPercentage=75", "-XX:InitialRAMPercentage=25", "-jar", "/app/app.jar"]
+ENTRYPOINT ["java", "-Djava.net.preferIPv4Stack=true", "-XX:MaxRAMPercentage=75", "-XX:InitialRAMPercentage=25", "-jar", "/app/app.jar"]
