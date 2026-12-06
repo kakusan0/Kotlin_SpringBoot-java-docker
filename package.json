@@ -10,12 +10,12 @@
   },
   "dependencies": {
     "@simplewebauthn/server": "^14.1.0",
+    "bootstrap": "5.3.8",
+    "bootstrap-icons": "1.13.1",
     "hono": "^4.13.23"
   },
   "devDependencies": {
     "@cloudflare/workers-types": "^5.20261203.1",
-    "bootstrap": "5.3.8",
-    "bootstrap-icons": "1.13.1",
     "typescript": "^5.9.3",
     "wrangler": "^4.171.0"
   },
