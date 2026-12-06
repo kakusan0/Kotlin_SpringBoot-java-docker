@@ -6,6 +6,7 @@ services:
       context: .
       dockerfile: Dockerfile
     container_name: demo-app
+    restart: "no"
     ports:
       - "8080:8080"
     environment:
@@ -30,6 +31,7 @@ services:
   db:
     image: postgres:latest
     container_name: demo-db-dev
+    restart: "no"
     environment:
       POSTGRES_USER: demo_user
       POSTGRES_PASSWORD: demo_pass
@@ -47,6 +49,7 @@ services:
   redis:
     image: redis:latest
     container_name: demo-redis-dev
+    restart: "no"
     ports:
       - "6379:6379"
     volumes:
@@ -60,6 +63,7 @@ services:
   vault:
     image: hashicorp/vault:latest
     container_name: vault
+    restart: "no"
     ports:
       - "8200:8200"
     environment:
