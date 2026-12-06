@@ -362,7 +362,7 @@
                         </goals>
                         <configuration>
                             <skip>${skip.frontend}</skip>
-                            <arguments>ci --no-audit --no-fund</arguments>
+                            <arguments>install --no-audit --no-fund</arguments>
                         </configuration>
                     </execution>
 

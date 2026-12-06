@@ -5,11 +5,9 @@
 
 # Build outputs
 target
-!target/
-target/*
-!target/app-0.0.1-SNAPSHOT.jar
 frontend/node_modules
 frontend/node
+frontend/obfuscate
 
 # Runtime/dev artifacts
 logs
